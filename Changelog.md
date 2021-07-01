@@ -1,3 +1,8 @@
+# 0.41
+## CHANGED
+- Performance improvements: autoreply now only fetches mails from since today minus 24 hours. This should make "remember" mode a lot more performant on long runtimes.
+
+
 # 0.4
 
 ## ETC:
