@@ -1,10 +1,14 @@
+# 0.42
+## CHANGED
+- Fixed possible memory leak with ram-ignorelist for message ids. This is now limited to 500 entries, and only recent entries from database will be added to it. Before the fix, the list was allowed to grow indefinitely. If you get more than 500 mails per day, you could increase this setting. You find it at line 290.
+
+
 # 0.41
 ## CHANGED
 - Performance improvements: autoreply now only fetches mails from since today minus 24 hours. This should make "remember" mode a lot more performant on long runtimes.
 
 
 # 0.4
-
 ## ETC:
 - Major code cleanup, almost completely new written
 
