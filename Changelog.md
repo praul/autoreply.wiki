@@ -1,3 +1,13 @@
+# 0.5
+**use UTC datetimes in repliers.py**
+
+## IMPROVED
+- Performance improvements. Mail date now gets correctly checked before everything else. autoreply also now remembers the time from the last mail check and dismisses all entries older than 24 hours. This date range could be tighter, but there could be mails left unanswered on slow mail servers.
+
+## CHANGES
+- Everything is now in UTC timezone. It was complicated calculating back and forth, because message dates were timezone aware. Everything gets converted to UTC now. Check your datetime in repliers.py and convert to UTC accordingly
+
+
 # 0.421
 ## CHANGED
 - Better error handling, reconnect on Imap Errors
