@@ -10,32 +10,42 @@ some changes with date checks and timezone settings
 ## CHANGES
 - to cope with timezone settings on mails the easy way, autoreply now completely uses utc instead of local time. mail datetimes will be correctly converted. You should adjust your datetime-settings in repliers.py
 
+***
 
 # 0.422
 ## FIXED
 - Fixed critical sqlite statement error
 
+***
 
 # 0.421
 ## CHANGED
 - Better error handling, reconnect on Imap Errors
 
+***
+
 # 0.42
 ## CHANGED
 - Fixed possible memory leak with ram-ignorelist for message ids. This is now limited to 500 entries, and only recent entries from database will be added to it. Before the fix, the list was allowed to grow indefinitely. If you use remember-mode and get more than 500 mails per day, you could increase this setting. You find it at line 290.
 
+***
 
 # 0.41
 ## CHANGED
 - Performance improvements: autoreply now only fetches mails from since today minus 24 hours. This should make "remember" mode a lot more performant on long runtimes.
 
+***
 
 # 0.4
 ## ETC:
 - Major code cleanup, almost completely new written
 
+***
+
 ## FIXED
 - Fixed: Timezones were not recognized in mail date checks
+
+***
 
 ## NEW FEATURES
 - Introduced "remember" mode. Set "mode": "remember" in repliers.py. In this mode, emails will NOT be marked as "replied". Instead, autoreply remembers the corresponding messageids. This is way slower than "reply" (default setting). Use this, if you still want to keep track of the replied emails you got during your out-of-office. Keep in mind, this could get slow, as there is no possibility to tell imap which mails to fetch. autoreplyer will always fetch all (unanswered, unread) mails and loop through them. Everytime. On remember mode, minimum refresh rate is 30 seconds.
