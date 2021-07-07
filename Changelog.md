@@ -1,3 +1,9 @@
+# 0.51
+
+## CHANGED
+- now handles faulty charactes in mail subjects that lead to errors on reply
+
+
 # 0.5
 some changes with date checks and timezone settings
 **autoreply now uses utc timezone completely - adjust your datetimes in repliers.py to utc values**
