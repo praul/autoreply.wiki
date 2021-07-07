@@ -1,7 +1,7 @@
 # 0.51
 
 ## CHANGED
-- now handles faulty charactes in mail subjects that lead to errors on reply
+- now handles faulty characters in mail subjects that lead to errors on reply
 
 
 # 0.5
