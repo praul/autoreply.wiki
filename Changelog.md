@@ -1,3 +1,10 @@
+# 0.521
+
+## CHANGES
+- fixed db actions on sender memorizing
+
+***
+
 # 0.52
 
 ## CHANGED:
