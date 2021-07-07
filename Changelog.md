@@ -1,8 +1,16 @@
+# 0.52
+
+## CHANGED:
+- switched from multiprocessing to threading. This should be lighter on resources.
+
+***
+
 # 0.51
 
 ## CHANGED
 - now handles faulty characters in mail subjects that lead to errors on reply
 
+***
 
 # 0.5
 some changes with date checks and timezone settings
