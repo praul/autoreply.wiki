@@ -6,6 +6,8 @@
 - switched from print to logging. introduced "loglevel" key in repliers.py
 - **switched to "remember" mode as default setting.** With this setting, autoreply leaves your mails completely untouched.
 - changed some strings and verbosity
+- if non-existant, db folder will be created on launch
+- renamed supplied repliers.py to repliers.py.example. This allows keeping the repo up-to-date while keeping your personal settings
 
 ## INFO
 - new keys in repliers.py. Though autoreply is backwards-compatible to old repliers.py versions, **from time to time, you should update your repliers.py with new keys**:
