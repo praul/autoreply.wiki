@@ -17,7 +17,7 @@
 ***
 
 # 0.521
-
+**you should get this update. It fixes an important issue with sender-memorization**
 ## CHANGED
 - fixed db actions on sender memorizing
 
