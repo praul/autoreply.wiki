@@ -5,6 +5,7 @@
 - more error-robust parsing of message header
 - switched from print to logging. introduced "loglevel" key in repliers.py
 - switched to "remember" mode as default setting. With this setting, autoreply leaves your mails completely untouched.
+- changed some strings and verbosity
 
 ## INFO
 - new keys in repliers.py. autoreply is backwards-compatible to old repliers.py versions. **From time to time, you should update your repliers.py with new keys**:
