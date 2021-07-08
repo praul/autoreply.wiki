@@ -7,8 +7,10 @@
 - switched to "remember" mode as default setting. With this setting, autoreply leaves your mails completely untouched.
 
 ## INFO
-- new keys in repliers.py. autoreply is backwards-compatible to old repliers.py versions. From time to time, you should update your repliers.py with new keys:
+- new keys in repliers.py. autoreply is backwards-compatible to old repliers.py versions. **From time to time, you should update your repliers.py with new keys**:
 - update your repliers.py with this key: ``"loglevel": 'INFO', #DEBUG, INFO, WARNING``
+
+***
 
 # 0.521
 
