@@ -1,7 +1,7 @@
 # 0.53-testing3
 
 ## CHANGED
-- major performance improvements: **autoreply now only fetches mail header.** this makes "remember" mode a lot more performant.
+- major performance improvements: **autoreply now only fetches mail header.** this makes mail fetching, especially in "remember" mode a lot faster.
 - more error-robust parsing of message header
 - switched from print to logging. introduced "loglevel" key in repliers.py
 - **switched to "remember" mode as default setting.** With this setting, autoreply leaves your mails completely untouched.
