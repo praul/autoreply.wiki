@@ -8,7 +8,7 @@
 - changed some strings and verbosity
 
 ## INFO
-- new keys in repliers.py. autoreply is backwards-compatible to old repliers.py versions. **From time to time, you should update your repliers.py with new keys**:
+- new keys in repliers.py. Though autoreply is backwards-compatible to old repliers.py versions, **from time to time, you should update your repliers.py with new keys**:
 - update your repliers.py with this key: ``"loglevel": 'INFO', #DEBUG, INFO, WARNING``
 - If you want autoreply to be less verbose, set loglevel to 'WARNING'. If you don't want any outputs at all, set it to 'ERROR'.
 
