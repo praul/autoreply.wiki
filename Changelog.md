@@ -11,6 +11,9 @@
 - update your repliers.py with this key: ``"loglevel": 'INFO', #DEBUG, INFO, WARNING``
 - If you want autoreply to be less verbose, set loglevel to 'WARNING'. If you don't want any outputs at all, set it to 'ERROR'.
 
+## TESTING
+- I'm now testing new versions (unless it's a critical bugfix release) for at least 24h before releasing it. You can use the label :testing for the most recent docker-image. But you shouldn't - might be unstable.
+
 ***
 
 # 0.521
