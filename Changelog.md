@@ -1,4 +1,4 @@
-# 0.53-testing3
+# 0.53
 
 ## CHANGED
 - major performance improvements: **autoreply now only fetches mail header.** this makes mail fetching, especially in "remember" mode a lot faster.
