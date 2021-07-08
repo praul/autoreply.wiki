@@ -1,6 +1,18 @@
+# 0.53
+
+## CHANGED
+- major performance improvements: **autoreply now only fetches mail header.** this makes "remember" mode a lot more performant.
+- more error-robust parsing of message header
+- switched from print to logging. introduced "loglevel" key in repliers.py
+- switched to "remember" mode as default setting. With this setting, autoreply leaves your mails completely untouched.
+
+## INFO
+- new keys in repliers.py. autoreply is backwards-compatible to old repliers.py versions. From time to time, you should update your repliers.py with new keys:
+- update your repliers.py with this key: ``"loglevel": 'INFO', #DEBUG, INFO, WARNING``
+
 # 0.521
 
-## CHANGES
+## CHANGED
 - fixed db actions on sender memorizing
 
 ***
@@ -28,7 +40,7 @@ some changes with date checks and timezone settings
 - performance improvements in remember mode, as now only the recent mails have to be checked for message ids
 
 
-## CHANGES
+## CHANGED
 - to cope with timezone settings on mails the easy way, autoreply now completely uses utc instead of local time. mail datetimes will be correctly converted. You should adjust your datetime-settings in repliers.py
 
 ***
