@@ -8,7 +8,7 @@
 - changed some strings and verbosity
 - if non-existant, db folder will be created on launch
 - renamed supplied repliers.py to repliers.py.example. This allows keeping the repo up-to-date while keeping your personal settings
-- changed order of processing. autoreply now (1) compares messageid to memory and database - (2) compares message datetime . (3) if new, autoreply saves messageid (4) checks sender for last reply (5) sends response (6) saves sender
+- changed order of processing. autoreply now (1) compares messageid to memory and database - (2) compares message datetime . (3) if new, autoreply saves messageid (4) checks sender for last reply (5) (6) saves sender (7) sends reply
 
 ## INFO
 - new keys in repliers.py. Though autoreply is backwards-compatible to old repliers.py versions, **from time to time, you should update your repliers.py with new keys**:
