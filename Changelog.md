@@ -1,3 +1,9 @@
+# 1.01 
+
+## FIXED
+- added tls option in repliers.py for using starttls on port 587. Set "smtp_use_ssl" to false when using this.
+
+
 # 0.53
 
 ## CHANGED
